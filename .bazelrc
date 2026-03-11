@@ -1,0 +1,13 @@
+# Build with C++17.
+build --cxxopt=-std=c++17
+build --host_cxxopt=-std=c++17
+
+# Use the local CPU backend by default.
+build --define=IREE_HAL_DRIVER_LOCAL_SYNC=true
+build --define=IREE_HAL_DRIVER_LOCAL_TASK=true
+build --define=IREE_HAL_EXECUTABLE_LOADER_EMBEDDED_ELF=true
+build --define=IREE_HAL_EXECUTABLE_LOADER_VMVX_MODULE=true
+
+# Disable warnings as errors for external dependencies.
+build --per_file_copt=external/.*@-w
+build --host_per_file_copt=external/.*@-w

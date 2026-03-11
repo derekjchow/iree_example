@@ -1,0 +1,18 @@
+# Bazel
+/bazel-*
+
+# Model artifacts
+*.tflite
+*.vmfb
+*.mlir
+
+# IDE
+.vscode/
+.idea/
+
+# Python venv
+.venv/
+
+# OS
+.DS_Store
+MODULE.bazel.lock
